@@ -1,3 +1,3 @@
-## Welcome to the Seoul Traffic ABM Wiki!
+## Settings
 
 ![](https://i.imgur.com/YdBKWxh.png)
