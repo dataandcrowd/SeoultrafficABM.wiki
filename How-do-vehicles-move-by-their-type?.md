@@ -1,3 +1,7 @@
+There are two sets of agentset where one has no destinations (moving randomly) and the other has destinations (moving between home and work). 
+
+
+### No Destinations
 
 ```
 to move [dist] ;;
@@ -22,15 +26,14 @@ to set-next-car-link [way n]
   face to-node
 
 end
+```
+## With Destinations
 
-
-
+```
 to travel [dist]
   set current one-of nodes-here    ;; if "current" isn't assigned, then the vehicles will fly everywhere..
   let dxnode distance to-node
 
-  ;let nodes-without-goal but-last path-work
-  ;let node-near-goal last nodes-without-goal
   ifelse dxnode > dist
     [forward dist]
     [
@@ -51,7 +54,6 @@ to travel [dist]
 end
 
 
-
 to park
   let hours item 1 table:get no2-back (ticks + 1)
   let minutes item 4 table:get no2-back (ticks + 1)
@@ -69,6 +71,9 @@ to park
 end
 
 
+### Things in common
+
+```
 to speed-up
   let max-speed .5 + random-float 1
   let min-speed .1
