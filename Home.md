@@ -10,7 +10,7 @@ In an attempt to use the new ODD protocol, I will firstly create a high-levelled
 |                     | People’s movement                     |                                 |
 
 
-### Initialisation
+### [Initialisation](https://github.com/mrsensible/SeoultrafficABM/wiki/02.-Initialisation)
 * Entity: Patches
 * Entity: Cars and People
 
