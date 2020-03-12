@@ -5,7 +5,7 @@ In an attempt to use the new ODD protocol, I will firstly create a high-levelled
 
 | Initialisation      | Submodels    | Analyses   |
 |---------------------|--------------|----------- |
-| Patches: Pollution  | Pollution    | Measure Health vulnerability |
+| Patches: Pollution  | Pollution change   | Measure Health vulnerability |
 | Agents: Car, People | Vehicle movement and emission control | Forecast Scenarios (LEZ On/Off)     |
 |                     | People’s movement                     |                                 |
 
