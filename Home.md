@@ -1,3 +1,9 @@
+## Overview
+
+
+
+
+
 ## Model Protocol
 Seoul CBD model is designed to follow the new ODD protocol that was published in March 2020 (http://jasss.soc.surrey.ac.uk/23/2/7.html). This new publication elaborates how ODD can be used to understand fellow modellers by not only providing the Guidance and Checklist given before but also how to summarise ODD at a high level as well as the nested ODD for complicated models.
 
