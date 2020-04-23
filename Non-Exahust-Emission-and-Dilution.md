@@ -23,7 +23,7 @@ The total emission attributed to non-exhausted sources can be articulated with t
 * E<sub>Resus</sub>: Corresponds to resuspension emissions
 
 
-#### 1) Tyre Wear
+#### Tyre Wear
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BTyre%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BTyre%2Cj%7D%20%5Ctimes%20F_%7Bs%2Ci%7D%20%5Ctimes%20S%28V%29)
 
@@ -40,7 +40,7 @@ From the model settings section<!-- Cite the section-->, we know that a vehicle 
 
 According to the table below, one passenger car (j) has an emission factor of .0107 (.0067-.0162) (g/km). In NetLogo, this can be converted to 32.1 per patch with an uncertainty range of 20.1 - 48.6. The size distribution F<sub>s,i</sub> can be converted by a fraction of 6 for PM<sub>10</sub>. 
 
-In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and declining effect of (-0.00974 $\times$ V + 1.78) between 40-90km/h. This slope speculates that speed associates with traffic mass.
+In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and declining effect of (-0.00974 * V + 1.78) between 40-90km/h. This slope speculates that speed associates with traffic mass.
 
 
 
@@ -71,9 +71,9 @@ In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and 
 
 | Velocity (km/h) | Factors (V)         |
 |-----------------|---------------------|
-| $V$ < 40        | 1.39                |
-| 40≤ $V$ ≤90     | -0.00974 $\times$ $V$ + 1.78 |
-| $V$ >90         | 0.902               |
+| *V* < 40        | 1.39                |
+| 40≤ *V* ≤90     | -0.00974 $\times$ *V* + 1.78 |
+| *V* >90         | 0.902               |
 
 ![](https://i.imgur.com/CLrUsx6.png)
 
@@ -81,34 +81,33 @@ In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and 
 #### Brake wear
 The equation for brake wear is exactly the same as tyre wear, which only has a few differences in parameters.
 
-\begin{align}
-TE = \sum_{i=1}N_j \times M_j \times EF_{Br,j} \times S(V)
-\end{align}
+![](https://latex.codecogs.com/gif.latex?E_%7BBrake%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BBr%2Cj%7D%20%5Ctimes%20S%28V%29)
 
-* $TE$: Total emission for the defined time period and spatial boundary (g/km)
-* $N_j$: Number of vehicles in category $j$ within the defined spatial boundary
-* $M_j$: mileage (km) driven by each vehicle in category $j$ during the defined time period
-* $EF_{Br,j}$ = TSP mass emission factor from road wear for vehicles in category $j$ (g/km)
-* $F_{s,i}$ = mass fraction of TSP that can be attributed to particle size class $i$
-* $S(V)$: Correction factor for a mean vehicle travelling speed V
+* *TE*: Total emission for the defined time period and spatial boundary (g/km)
+* *N_j*: Number of vehicles in category *j* within the defined spatial boundary
+* *M_j*: mileage (km) driven by each vehicle in category *j* during the defined time period
+* *EF_{Br,j}* = TSP mass emission factor from road wear for vehicles in category *j* (g/km)
+* *F_{s,i}* = mass fraction of TSP that can be attributed to particle size class *i*
+* *S(V)*: Correction factor for a mean vehicle travelling speed V
 
 
-As mentioned in the Tyre wear section, emission factors for passenger cars has to fit to a unit set in the virtual environment. Thus the EF value .0075(g/km) converts to 21.5(µg/patch). The size distribution of PM<sub>10</sub> is 0.98. The brake wear, particularly from the linings, are worn out quickly when the driver acclerates and decelerates frequently, and this tends to happen when the traffic volume is high.
+As mentioned in the Tyre wear section, emission factors for passenger cars have to fit to a unit set in the virtual environment. Thus the EF value .0075(g/km) converts to 21.5(µg/patch). The size distribution of PM<sub>10</sub> is 0.98. The brake wear, particularly from the linings, are worn out quickly when the driver accelerates and decelerates frequently, and this tends to happen when the traffic volume is high.
 
 <br>
 
 **Table** *TSP emission factors for source category road vehicle brake wear*
+
 | Vehicle class (j)   | TSP emission factor (g/km) | Uncertainty range |
 |---------------------|----------------------------|-------------------|
 | Two-wheel vehicles  | 0.0037                     | .0022 - .0050     |
-| ==Passenger cars==  | ==0.0075==                 | ==.0044 - .0010==     |
+| Passenger cars  | 0.0075                 | .0044 - .0010     |
 | Light-duty trucks   | 0.0117                     | .0088 - .0145     |
 | Heavy-duty vehicles | Separate Equation          | .0235 - .0420     |
-
 
 <br>
 
 **Table** *Size distribution of brake wear particles*
+
 | Particle size class (i) | Mass Fraction of TSP |
 |-------------------------|------------------------|
 | TSP                     | 1                      |
@@ -124,9 +123,9 @@ As mentioned in the Tyre wear section, emission factors for passenger cars has t
 
 | Velocity (km/h) | Factors (V)         |
 |-----------------|---------------------|
-| $V$ < 40        | 1.67                |
-| 40≤ $V$ ≤95     | -0.0270 $\times$ $V$ + 2.75 |
-| $V$ >95         | 0.185               |
+| *V* < 40        | 1.67                |
+| 40≤ *V* ≤95     | -0.0270 *\times* *V* + 2.75 |
+| *V* >95         | 0.185               |
 
 
 ![](https://i.imgur.com/0h8XARo.png)
@@ -137,23 +136,21 @@ As mentioned in the Tyre wear section, emission factors for passenger cars has t
 #### Surface wear (i.e. Road Abrasion)
 Road surface wear is caused by the appearance of wheel marks when the vehicle passes or destroyed by heavy vehicles. The formula is as follows.
 
+![](https://latex.codecogs.com/gif.latex?E_%7BRoad%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BSW%2Cj%7D)
 
-\begin{align}
-TE = \sum_{i=1}N_j \times M_j \times EF_{SW,j} 
-\end{align}
+* TE: Total emission for the defined time period and spatial boundary (g)
+* N_j: Number of vehicles in category j within the defined spatial boundary
+* M_j: mileage (km) driven by each vehicle in category j during the defined time period
+* EF_{SW,j} = TSP mass emission factor from surface wear for vehicles in category j (g/km)
+* F_{s,i} = mass fraction of TSP that can be attributed to particle size class I
 
-* $TE$: Total emission for the defined time period and spatial boundary (g)
-* $N_j$: Number of vehicles in category $j$ within the defined spatial boundary
-* $M_j$: mileage (km) driven by each vehicle in category $j$ during the defined time period
-* $EF_{SW,j}$ = TSP mass emission factor from surface wear for vehicles in category $j$ (g/km)
-* $F_{s,i}$ = mass fraction of TSP that can be attributed to particle size class $i$
 
 0.0150 -> 45µg/m<sup>3</sup> in NetLogo.
 
 
-
 **Table** *TSP emission factors from road surface wear*
-| Vehicle class ($j$)   | TSP emission factor (g/km) |
+
+| Vehicle class (*j*)   | TSP emission factor (g/km) |
 |---------------------|----------------------------|
 | Two-wheel vehicles  | 0.0060                     |
 | Passenger cars      | 0.0150                     |
@@ -164,7 +161,7 @@ TE = \sum_{i=1}N_j \times M_j \times EF_{SW,j}
 <br>
 
 **Table** *Size distribution of raod surface wear particles*
-| Particle size class ($i$) | Mass fraction ($f_{R,i}$) of TSP |
+| Particle size class (*i*) | Mass fraction (*f<sub>R,I</sub>*) of TSP |
 |-------------------------|-----------------------------|
 | TSP                     | 1                           |
 | PM<sub>10</sub>         | 0.5                         |
