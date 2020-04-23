@@ -182,7 +182,7 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
     * Surface Wear: 
     * Resuspension:
     * Dilution: 
-    * Total Emission: T + B + S + R - D
+    * PM<sub>10</sub> concentration: T + B + S + R - D
 
 
 * Speed Transformation
