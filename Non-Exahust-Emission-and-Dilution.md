@@ -17,9 +17,9 @@ The total emission attributed to non-exhausted sources can be articulated with t
 ![](https://latex.codecogs.com/gif.latex?E_%7Btotal%7D%20%3D%20E_%7BTyre%7D%20&plus;%20E_%7BBrake%7D%20&plus;%20E_%7BRoad%7D%20&plus;%20E_%7BResus%7D)
 
 * E<sub>Total</sub>: the total non-exhuast PM emission
-* E<sub>Tyre</sub>: PM emission from tyre wear
-* E<sub>Brake</sub>: PM emission from brake wear
-* E<sub>Road</sub>: PM emission due to road abtrasion
+* [E<sub>Tyre</sub>: PM emission from tyre wear](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#tyre-wear)
+* [E<sub>Brake</sub>: PM emission from brake wear](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#tyre-wear)
+* [E<sub>Road</sub>: PM emission due to road abtrasion](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#surface-wear-ie-road-abrasion)
 * E<sub>Resus</sub>: Corresponds to resuspension emissions
 
 
@@ -83,11 +83,11 @@ The equation for brake wear is exactly the same as tyre wear, which only has a f
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BBrake%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BBr%2Cj%7D%20%5Ctimes%20S%28V%29)
 
-* *TE*: Total emission for the defined time period and spatial boundary (g/km)
-* *N_j*: Number of vehicles in category *j* within the defined spatial boundary
-* *M_j*: mileage (km) driven by each vehicle in category *j* during the defined time period
-* *EF_{Br,j}* = TSP mass emission factor from road wear for vehicles in category *j* (g/km)
-* *F_{s,i}* = mass fraction of TSP that can be attributed to particle size class *i*
+* *E<sub>Tyre<>/sub*: Total emission for the defined time period and spatial boundary (g/km)
+* *N<sub>j</sub>*: Number of vehicles in category *j* within the defined spatial boundary
+* *M<sub>j</sub>*: mileage (km) driven by each vehicle in category *j* during the defined time period
+* *EF<sub>Br,j</sub>* = TSP mass emission factor from road wear for vehicles in category *j* (g/km)
+* *F<sub>s,i</sub>* = mass fraction of TSP that can be attributed to particle size class *i*
 * *S(V)*: Correction factor for a mean vehicle travelling speed V
 
 
@@ -100,7 +100,7 @@ As mentioned in the Tyre wear section, emission factors for passenger cars have 
 | Vehicle class (j)   | TSP emission factor (g/km) | Uncertainty range |
 |---------------------|----------------------------|-------------------|
 | Two-wheel vehicles  | 0.0037                     | .0022 - .0050     |
-| Passenger cars  | 0.0075                 | .0044 - .0010     |
+| Passenger cars      | 0.0075                     | .0044 - .0010     |
 | Light-duty trucks   | 0.0117                     | .0088 - .0145     |
 | Heavy-duty vehicles | Separate Equation          | .0235 - .0420     |
 
@@ -124,7 +124,7 @@ As mentioned in the Tyre wear section, emission factors for passenger cars have 
 | Velocity (km/h) | Factors (V)         |
 |-----------------|---------------------|
 | *V* < 40        | 1.67                |
-| 40≤ *V* ≤95     | -0.0270 *\times* *V* + 2.75 |
+| 40≤ *V* ≤95     | -0.0270 * *V* + 2.75 |
 | *V* >95         | 0.185               |
 
 
@@ -138,11 +138,11 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BRoad%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BSW%2Cj%7D)
 
-* TE: Total emission for the defined time period and spatial boundary (g)
-* N_j: Number of vehicles in category j within the defined spatial boundary
-* M_j: mileage (km) driven by each vehicle in category j during the defined time period
-* EF_{SW,j} = TSP mass emission factor from surface wear for vehicles in category j (g/km)
-* F_{s,i} = mass fraction of TSP that can be attributed to particle size class I
+* E<sub>Road</sub>: Total emission for the defined time period and spatial boundary (g)
+* N<sub>j</sub>: Number of vehicles in category j within the defined spatial boundary
+* M<sub>j</sub>: mileage (km) driven by each vehicle in category j during the defined time period
+* EF<sub>SW,j</sub> = TSP mass emission factor from surface wear for vehicles in category j (g/km)
+* F<sub>s,i</sub> = mass fraction of TSP that can be attributed to particle size class I
 
 
 0.0150 -> 45µg/m<sup>3</sup> in NetLogo.
@@ -169,25 +169,20 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
 
 
 ### 2. Dispersion and Dilution
-이 연구에서 확산모형은 깊게 다루지 않을 것이고 넷로고에 있는 기본 `in-cone`을 이용해서 
-* Resuspension
-* Dilution
+대기오염물질의 확산모형은 많이 있으나, 이는 대부분 exhaust emission기반이라서 이 연구에 적합하지 않다.
+따라서 미세먼지의 확산모형보다는 재비산하는 과정은 NetLogo에 있는 기본 `in-cone`을 이용하여 모의하였다.
 
-[Dillution paper - 110 seconds](http://aaqr.org/files/article/592/13_AAQR-13-06-OA-0221_145-155.pdf)
+희석되는 과정은 [Dillution paper](http://aaqr.org/files/article/592/13_AAQR-13-06-OA-0221_145-155.pdf)에 적힌대로 110초의 근사치인 ticks정도만에 사라지도록 설계하였다.
 
 
 ### 3. Application in NetLogo
-In NetLogo, a passenger car will emit  
+이를 넷로고에 실제로 적용하면 다음과 같다.
 
 * One passenger car
     * Tyre Wear:
     * Brake Wear
     * Surface Wear: 
-
-
-
-
-
-
-
+    * Resuspension:
+    * Dilution: 
+    * Total Emission: T + B + S + R - D
 
