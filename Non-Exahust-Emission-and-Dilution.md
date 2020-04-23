@@ -184,3 +184,10 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
     * Dilution: 
     * Total Emission: T + B + S + R - D
 
+
+* Speed Transformation
+    * 60km/h: 3
+    * 40km/h: 2
+    * 20km/h: 1
+    * 10km/h: .5
+    *  5km/h: .25
