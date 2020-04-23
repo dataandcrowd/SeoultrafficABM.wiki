@@ -23,7 +23,7 @@ The total emission attributed to non-exhausted sources can be articulated with t
 * E<sub>Resus</sub>: Corresponds to resuspension emissions
 
 
-#### Tyre Wear
+#### Tyre Wear [Top](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#1-a-simplified-algorithm-to-measure-non-exhaust-emission)
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BTyre%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BTyre%2Cj%7D%20%5Ctimes%20F_%7Bs%2Ci%7D%20%5Ctimes%20S%28V%29)
 
@@ -41,8 +41,6 @@ From the model settings section<!-- Cite the section-->, we know that a vehicle 
 According to the table below, one passenger car (j) has an emission factor of .0107 (.0067-.0162) (g/km). In NetLogo, this can be converted to 32.1 per patch with an uncertainty range of 20.1 - 48.6. The size distribution F<sub>s,i</sub> can be converted by a fraction of 6 for PM<sub>10</sub>. 
 
 In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and declining effect of (-0.00974 * V + 1.78) between 40-90km/h. This slope speculates that speed associates with traffic mass.
-
-
 
 **Table** *TSP emission factors for source category road vehicle tyre wear* ([European Environment Agency, 2019](https://bit.ly/3cDrJjC))
 
@@ -78,7 +76,7 @@ In terms of vehicle speed, EEA sets the parameter *V* by 1.39 below 40km/h, and 
 ![](https://i.imgur.com/CLrUsx6.png)
 
 
-#### Brake wear
+#### Brake wear [Top](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#1-a-simplified-algorithm-to-measure-non-exhaust-emission)
 The equation for brake wear is exactly the same as tyre wear, which only has a few differences in parameters.
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BBrake%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BBr%2Cj%7D%20%5Ctimes%20S%28V%29)
@@ -133,7 +131,7 @@ As mentioned in the Tyre wear section, emission factors for passenger cars have 
 <br>
 
 
-#### Surface wear (i.e. Road Abrasion)
+#### Surface wear (i.e. Road Abrasion) [Top](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#1-a-simplified-algorithm-to-measure-non-exhaust-emission)
 Road surface wear is caused by the appearance of wheel marks when the vehicle passes or destroyed by heavy vehicles. The formula is as follows.
 
 ![](https://latex.codecogs.com/gif.latex?E_%7BRoad%7D%20%3D%20%5Csum_%7Bi%3D1%7DN_j%20%5Ctimes%20M_j%20%5Ctimes%20EF_%7BSW%2Cj%7D)
@@ -168,7 +166,7 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
 | PM<sub>2.5</sub>        | 0.27                        |
 
 
-### 2. Dispersion and Dilution
+### 2. Dispersion and Dilution [Top](https://github.com/mrsensible/SeoultrafficABM/wiki/Non-Exahust-Emission-and-Dilution#1-a-simplified-algorithm-to-measure-non-exhaust-emission)
 대기오염물질의 확산모형은 많이 있으나, 이는 대부분 exhaust emission기반이라서 이 연구에 적합하지 않다.
 따라서 미세먼지의 확산모형보다는 재비산하는 과정은 NetLogo에 있는 기본 `in-cone`을 이용하여 모의하였다.
 
