@@ -172,22 +172,3 @@ Road surface wear is caused by the appearance of wheel marks when the vehicle pa
 
 희석되는 과정은 [Dillution paper](http://aaqr.org/files/article/592/13_AAQR-13-06-OA-0221_145-155.pdf)에 적힌대로 110초의 근사치인 ticks정도만에 사라지도록 설계하였다.
 
-
-### 3. Application in NetLogo
-이를 넷로고에 실제로 적용하면 다음과 같다.
-
-* One passenger car
-    * Tyre Wear:
-    * Brake Wear
-    * Surface Wear: 
-    * Resuspension:
-    * Dilution: 
-    * PM<sub>10</sub> concentration: T + B + S + R - D
-
-
-* Speed Transformation
-    * 60km/h: 3
-    * 40km/h: 2
-    * 20km/h: 1
-    * 10km/h: .5
-    *  5km/h: .25
