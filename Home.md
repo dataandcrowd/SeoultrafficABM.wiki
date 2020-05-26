@@ -9,6 +9,12 @@ In an attempt to use the new ODD protocol, I will firstly create a high-levelled
 | Agents: Car, People | Vehicle movement and emission control | Forecast Scenarios (LEZ On/Off)     |
 |                     | People’s movement                     |                                 |
 
+
+* Sensitivity Outcome?
+![](https://i.imgur.com/1Mfb685.png)
+
+
+
 <!--
 ### [Initialisation](https://github.com/mrsensible/SeoultrafficABM/wiki/02.-Initialisation)
 * Entity: Patches
