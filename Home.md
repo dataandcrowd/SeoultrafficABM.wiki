@@ -14,28 +14,3 @@ In an attempt to use the new ODD protocol, I will first create a high-levelled a
 * NetLogo Interface
 ![](https://i.imgur.com/6CFe2wP.png)
 
-
-<br><br><br>
-
-
-
-
-* Sensitivity Outcome?
-![](https://i.imgur.com/1Mfb685.png)
-
-
-
-<!--
-### [Initialisation](https://github.com/mrsensible/SeoultrafficABM/wiki/02.-Initialisation)
-* Entity: Patches
-* Entity: Cars and People
-
-### Submodels
-* Pollution Change
-* Vehicle movement and emission control
-* People's movement
-
-### Analyses
-* Measure Health vulnerability (by age, by road, by station exits) 
-* Forecast Scenarios (LEZ On/Off)
--->
