@@ -4,13 +4,14 @@ Seoul CBD model is designed to follow the new ODD protocol that was published in
 In an attempt to use the new ODD protocol, I will first create a high-levelled and visual overview of my ODD.
 
 | Initialisation      | Submodels                   | Simulation|
-|---------------------|---------------------------------------|----------- |
-| Patches: Pollution  | Pollution change                      | Measure Health vulnerability |
-| Agents: Car, People | Vehicle movement and emission control | Forecast Scenarios (LEZ On/Off)     |
-|                     | People’s movement                     | Awareness  |
+|---------------------|-----------------------|----------- |
+| Patches: Pollution  | Pollution generation  | Measure Health vulnerability |
+| Agents: Car, People | Vehicle movement  | Forecast Scenarios (LEZ On/Off)     |
+|                     | People’s movement | Awareness  |
 
 <br><br><br>
 
 * NetLogo Interface
-![](https://i.imgur.com/6CFe2wP.png)
+![CBD_Cars_July01 interface](https://user-images.githubusercontent.com/25252172/87755703-5f703b00-c7ff-11ea-96dc-15954f807677.png)
+
 
